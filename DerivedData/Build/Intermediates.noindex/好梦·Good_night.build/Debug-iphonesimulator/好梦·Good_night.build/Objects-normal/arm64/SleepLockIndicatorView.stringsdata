@@ -1,0 +1,16 @@
+{
+  "source": "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/SleepLockIndicatorView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "剩余锁定时间",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 50
+        }
+      }
+    ]
+  },
+  "version": 1
+}

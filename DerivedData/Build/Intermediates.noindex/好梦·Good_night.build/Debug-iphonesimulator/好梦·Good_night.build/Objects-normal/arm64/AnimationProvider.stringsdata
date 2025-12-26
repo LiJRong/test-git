@@ -1,0 +1,40 @@
+{
+  "source": "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/AnimationProvider.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "动画性能优化演示",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "当前帧率限制: %lffps",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "严格模式: %@",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "动画复杂度: %@",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 284
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -4,7 +4,7 @@ import SwiftUI
 import SwiftData
 
 @main
-struct ___PACKAGENAME:identifier___App: App {
+struct GoodNightApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,

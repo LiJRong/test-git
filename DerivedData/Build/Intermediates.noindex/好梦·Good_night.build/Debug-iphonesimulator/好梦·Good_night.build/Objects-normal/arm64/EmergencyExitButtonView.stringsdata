@@ -1,0 +1,24 @@
+{
+  "source": "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/EmergencyExitButtonView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "长按退出",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "坚持早睡，健康回归",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 91
+        }
+      }
+    ]
+  },
+  "version": 1
+}

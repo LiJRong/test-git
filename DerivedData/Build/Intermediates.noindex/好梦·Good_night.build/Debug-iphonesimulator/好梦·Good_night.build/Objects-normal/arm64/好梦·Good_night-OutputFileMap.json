@@ -1,0 +1,139 @@
+{
+  "" : {
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/好梦·Good_night-primary.dia",
+    "emit-module-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/好梦·Good_night-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/好梦·Good_night-primary-emit-module.dia",
+    "pch" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/好梦·Good_night-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/好梦·Good_night-primary.swiftdeps"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/AnimationProvider.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/AnimationProvider~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/BackgroundElementsView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/BackgroundElementsView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/ContentView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/EmergencyExitButtonView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/EmergencyExitButtonView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/Item.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/Item~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/PerformanceOptimizationView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/PerformanceOptimizationView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/SleepLockIndicatorView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepLockIndicatorView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/SleepModeTransitionView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/SleepModeTransitionView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/TimeSettingView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/TimeSettingWheelView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/TimeSettingWheelView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/WhiteNoiseControlView.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/WhiteNoiseControlView~partial.swiftmodule"
+  },
+  "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/好梦·Good_night/___Good_nightApp.swift" : {
+    "const-values" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.swiftconstvalues",
+    "dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.d",
+    "diagnostics" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.dia",
+    "index-unit-output-path" : "/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.o",
+    "llvm-bc" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.bc",
+    "object" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.o",
+    "swift-dependencies" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp.swiftdeps",
+    "swiftmodule" : "/Users/lijinrong/Desktop/vibe coding/好梦·Good_night/DerivedData/Build/Intermediates.noindex/好梦·Good_night.build/Debug-iphonesimulator/好梦·Good_night.build/Objects-normal/arm64/___Good_nightApp~partial.swiftmodule"
+  }
+}
